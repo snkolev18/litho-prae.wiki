@@ -2,7 +2,7 @@
 <hr>
 <h2>Table of cntents: </h2>
 
-1. About:
+1. <a href="https://github.com/snkolev18/litho-prae/wiki/About">About:</a>
 * Team
 * Summary of the site
 2. Technical Overview
