@@ -15,6 +15,5 @@
       	<li>Blockschemes</li>
     </ul>
   </li>
-  <li><a href="#">Conclusion</a></li>
-  <li><a href="#">How to download?</a></li>
+  <li><a href="https://github.com/snkolev18/litho-prae/wiki/3.Conclusion">Conclusion</a></li>
 </ul>
