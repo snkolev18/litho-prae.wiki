@@ -2,18 +2,19 @@
 <hr>
 <h2>Table of cntents: </h2>
 
-1. <a href="https://github.com/snkolev18/litho-prae/wiki/About">About:</a>
-* Team
-* Summary of the site
-2. <a href="https://github.com/snkolev18/litho-prae/wiki/2.-Technical-Overview"> Technical Overview </a>
-* General concept
-* Function overview
-* Quality Assurance and Testing
-* Blockschemes
-3. Conclusion
-4. How to download?
-
-
-***
-Thanks for visiting our repository! :)
-
+<ul>
+  <li><a href="https://github.com/snkolev18/litho-prae/wiki/1.-About">About</a>
+    <ul>
+      <li>Team</li>
+      <li>Summary of the site</li>
+    </ul>
+  </li>
+  <li><a href="https://github.com/snkolev18/litho-prae/wiki/2.-Technical-Overview">Technical overview</a>
+  	<ul>
+    	<li>General concept</li>
+      	<li>Blockschemes</li>
+    </ul>
+  </li>
+  <li><a href="#">Conclusion</a></li>
+  <li><a href="#">How to download?</a></li>
+</ul>
