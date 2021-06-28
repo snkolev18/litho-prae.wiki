@@ -1,1 +1,1 @@
-`Thanks for visiting our website! :)`
+Thanks for visiting our website! :)
