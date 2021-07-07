@@ -12,7 +12,7 @@
   <li><a href="https://github.com/snkolev18/litho-prae/wiki/2.-Technical-Overview">Technical overview</a>
   	<ul>
     	<li>General concept</li>
-      	<li>Blockschemes</li>
+      	<li>ERD</li>
     </ul>
   </li>
   <li><a href="https://github.com/snkolev18/litho-prae/wiki/3.Conclusion">Conclusion</a></li>
