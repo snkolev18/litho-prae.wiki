@@ -3,7 +3,7 @@
   <li><a href="https://github.com/snkolev18/litho-prae/wiki/1.-About">About</a>
     <ul>
       <li>Team</li>
-      <li>Summary of the site</li>
+      <li>Summary of the application</li>
     </ul>
   </li>
   <li><a href="https://github.com/snkolev18/litho-prae/wiki/2.-Technical-Overview">Technical overview</a>
